@@ -70,5 +70,4 @@ Chay fallback de dien them cac dong trong:
 
 - `sumdoc/` la dataset anh dau vao.
 - `alpr-system/runs/license_plate_vn/weights/best.pt` la model YOLO dung de phat hien bien so.
-- `.venv/` khong nen day len Git.
 # DADUDOANBIENSOXE
